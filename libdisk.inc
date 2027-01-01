@@ -25,6 +25,6 @@ libdisk_verifsup:
 ;; Output: CF - set: fail; unset: success
 ;; Definitively clobbered: AX
 libdisk_rwfunc:
-    xor al, al ; NOTE: s0 does not need rw with verify (NOTE 2: xor al, al is smaller than mov al, 0)
+    xor al, al ; NOTE: this library does not implement rw with verify (NOTE 2: xor al, al is smaller than mov al, 0)
     int 0x13
     ret
