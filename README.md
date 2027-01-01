@@ -1,4 +1,4 @@
-# libdisk v0.1 - An x86 LBA functions library
+# libdisk v0.1.1 - An x86 LBA functions library
 This is an open source library with 2 LBA functions that make loading a program within a bootloader easier.
 
 ## Functions
