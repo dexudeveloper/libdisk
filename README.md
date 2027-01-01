@@ -18,3 +18,6 @@ To use this library in your bootloader code, put `%include "<path to libdisk.inc
 
 ## Dependencies
 There are no dependencies for the library. The library is intended for execution in 16-bit Real Mode with interrupts enabled and Intel syntax.
+
+## Credit
+You do not need to credit me if you use this library, since it is public domain.
