@@ -1,6 +1,6 @@
 
 ;;; libdisk.inc - LBA functions library
-;;; Intended usage: 16-bit Real Mode / Intel assembly syntaxr
+;;; Intended usage: 16-bit Real Mode / Intel assembly syntax
 
 ;; libdisk_verifsup: Verify support for LBA disk access functions
 ;; Input: DL
