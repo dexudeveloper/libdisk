@@ -1,4 +1,3 @@
-
 ;;; libdisk.inc - LBA functions library
 ;;; Intended usage: 16-bit Real Mode / Intel assembly syntax
 
